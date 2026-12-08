@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // iPhone·iPad는 15px 입력칸을 누르면 화면을 자동 확대합니다. 확대 상한을 1로 두면 자동 확대만 막히고, 두 손가락 확대는 iOS가 계속 허용합니다.
+      if (/iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) {
+        document.querySelector('meta[name="viewport"]').setAttribute("content", "width=device-width, initial-scale=1.0, maximum-scale=1.0");
+      }
+    </script>
+    <meta
+      name="description"
+      content="KAIST 대학원생 배드민턴 동아리 G-Bird 출석 및 점수 현황"
+    />
+    <title>G-Bird</title>
+    <link rel="icon" type="image/svg+xml" href="/brand/gbird-icon-color.svg" />
+    <link rel="icon" type="image/png" href="/brand/gbird-icon-color-64.png" />
+    <link rel="apple-touch-icon" href="/brand/gbird-profile-navy-icon-180.png" />
+    <meta property="og:title" content="G-Bird" />
+    <meta property="og:description" content="KAIST 대학원생 배드민턴 동아리 G-Bird 출석 및 점수 현황" />
+    <meta property="og:image" content="https://gbird-kaist.github.io/brand/gbird-banner-16x9-navy-1200.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-C7E3leLD.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BOALDfqu.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
